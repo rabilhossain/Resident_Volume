@@ -1,0 +1,6 @@
+{
+  "name": "Resident Volume",
+  "description": "A delightful interactive pixel-art volume controller where a little resident lives inside your volume slider track, reacting dynamically as you adjust your device audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

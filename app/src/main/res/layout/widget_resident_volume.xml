@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="2dp">
+
+    <!-- Left 0.5 cell: Clear Glossy Bubble '-' button (-5 volume) -->
+    <ImageButton
+        android:id="@+id/widget_btn_down"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.5"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:contentDescription="Decrease volume by 5"
+        android:focusable="true"
+        android:padding="2dp"
+        android:scaleType="fitCenter" />
+
+    <!-- Middle 3x1 space: Exact Resident Slider + 51 point-click hotspot slices -->
+    <FrameLayout
+        android:id="@+id/widget_slider_container"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="3">
+
+        <ImageView
+            android:id="@+id/widget_slider_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Resident Volume Slider"
+            android:scaleType="fitCenter" />
+
+        <LinearLayout
+            android:id="@+id/widget_slider_hotspots"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            android:orientation="horizontal">
+
+            <FrameLayout android:id="@+id/widget_slice_0" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_6" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_7" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_8" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_9" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_10" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_11" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_12" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_13" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_14" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_15" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_16" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_17" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_18" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_19" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_20" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_21" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_22" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_23" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_24" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_25" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_26" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_27" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_28" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_29" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_30" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_31" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_32" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_33" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_34" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_35" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_36" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_37" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_38" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_39" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_40" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_41" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_42" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_43" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_44" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_45" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_46" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_47" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_48" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_49" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+            <FrameLayout android:id="@+id/widget_slice_50" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@android:color/transparent" android:clickable="true" android:focusable="true" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Right 0.5 cell: Clear Glossy Bubble '+' button (+5 volume) -->
+    <ImageButton
+        android:id="@+id/widget_btn_up"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.5"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:contentDescription="Increase volume by 5"
+        android:focusable="true"
+        android:padding="2dp"
+        android:scaleType="fitCenter" />
+
+</LinearLayout>
